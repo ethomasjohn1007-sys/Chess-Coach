@@ -1,1 +1,1 @@
-Live app: https://go-chess-coach-ethomasjohn-sys.netlify.app
+Live app: https://gochess-coach-ethomasjohn-sys.netlify.app
